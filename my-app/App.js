@@ -1,13 +1,13 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, ScrollView } from 'react-native';
 import acteurs from './data/acteur';
-import Acteur from './components/Acteurs'; 
-import { ScrollView } from 'react-native-web';
+import Acteur from './components/Acteur';
 
 export default function App() {
-    console.log(acteurs); // Vérifie que les données s'affichent dans la console
+  console.log(acteurs);
+
   return (
-     <ScrollView style={styles.container}>
+    <ScrollView style={styles.container}>
       {acteurs.map((acteur, index) => (
         <Acteur
           key={index}
