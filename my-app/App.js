@@ -1,6 +1,7 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 import acteurs from './data/acteur';
+import Acteur from './components/Acteur'; 
 
 export default function App() {
     console.log(acteurs); // Vérifie que les données s'affichent dans la console
