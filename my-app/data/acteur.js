@@ -35,3 +35,4 @@ const acteurs = [
     phrase_culte: "J'aime tes cornes." // Maleficent
   }
 ];
+export default acteurs;
